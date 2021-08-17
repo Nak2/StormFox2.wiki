@@ -18,12 +18,12 @@ Time is represented as a [Number] between 0 and 1440.
 |--------------------------------------------------------------------------------|----------------------------------------------------------|
 |<nobr>![alt text][sv] StormFox2.Time.Set( [Number] )</nobr>                     |Sets the time.                                            |
 |<nobr>![alt text][sh] StormFox2.Time.SetSpeed( [Number] )</nobr>                |Sets the timespeed. 1 being RL-time. 60 being 60x RL-time.|
-|<nobr>![alt text][cl] [String] StormFox2.Time.GetDisplay( [Number] = CurrentTime )</nobr>|Returns the time using the client-settings. Useful for displays. |
 |<nobr>![alt text][sh] [Number] StormFox2.Time.Get( [Bool] NearestSecond )</nobr>|Returns the current time.                                 |
+|<nobr>![alt text][cl] [String] StormFox2.Time.GetDisplay( [Number] = CurrentTime )</nobr>|Returns the time using the client-settings. Useful for displays. |
+|<nobr>![alt text][sh] [Number] StormFox2.Time.GetSpeed()</nobr>                 |Returns the current time-speed.                           |
 |<nobr>![alt text][sh] [Number] StormFox2.Time.StringToTime( [String] )</nobr>   |Takes a string input and tries to convert it to a number. |
 |<nobr>![alt text][sh] [String] StormFox2.Time.TimeToString( [Number] = CurrentTime, [bool] UseAMPM= false )</nobr>   |Returns the time as a string.|
 |<nobr>![alt text][sh] [Number] StormFox2.Time.StringToTime( [String] )</nobr>     |Takes a string input and tries to convert it to a number. |
-|<nobr>![alt text][sh] [Number] StormFox2.Time.GetSpeed()</nobr>                 |Returns the current time-speed.                           |
 |<nobr>![alt text][sh] [Bool] StormFox2.Time.IsDay ( [Number] = CurrentTime )</nobr>|Returns true if the sun is up.                          |
 |<nobr>![alt text][sh] [Bool] StormFox2.Time.IsNight( [Number] = CurrentTime )</nobr>|Returns true if the sun is down.                      |
 |<nobr>![alt text][sh] [Bool] StormFox2.Time.IsBetween(</nobr> [Number]&nbsp;From, [Number]&nbsp;To, [Number]&nbsp;=&nbsp;CurrentTime )|Returns true if the time is between the two numbers.|
