@@ -46,7 +46,7 @@ E.g; `StormFox2.Weather.<X>` has all the weather functions.
 
 |Subcategories                        |Description|
 |-------------------------------------|--------------------------------------------------------------------------------------------|
-|![alt text][sh] StormFox2.Time                       |Time related functions.                                                     |
+|![alt text][sh] [StormFox2.Time]                     |Time related functions.                                                     |
 |![alt text][sh] StormFox2.Temperature                |Temperature functions.                                                      |
 |![alt text][sh] StormFox2.Weather                    |Weather related functions.                                                  |
 |![alt text][sh] StormFox2.Downfall                   |Downfall is particle functions like raindrops.                              |
@@ -56,6 +56,9 @@ E.g; `StormFox2.Weather.<X>` has all the weather functions.
 |![alt text][sv] StormFox2.Network                    |Sets and sends the data to all clients                                      |
 |![alt text][cl] StormFox2.Client                     |Contains the GetQualityNumber function.                                     |
 |![alt text][cl] StormFox2.Environment                |Functions regarding the clients current environment. I.e if they're outside.|
+
+[StormFox2.Time]: https://github.com/Nak2/StormFox2/wiki/API---Time
+
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server Side"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
