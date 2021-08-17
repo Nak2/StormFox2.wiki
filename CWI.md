@@ -9,7 +9,7 @@
 
 |Hooks                          |Description|
 |-------------------------------------|--------------------|
-|<nobr>![alt text][sh] CWI.Init</nobr>                               |Gets called once CWI is ready.       |
+|<nobr>![alt text][sh] CWI.Init (Added in next update!)</nobr>       |Gets called once CWI is ready.       |
 |<nobr>![alt text][sh] CWI.NewWeather( [String] weathername )</nobr> |Gets called when the weather changes.|
 |<nobr>![alt text][sh] CWI.NewDay</nobr>                             |Gets called when a new day starts.   |
 
