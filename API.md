@@ -1,4 +1,3 @@
-# API
 ### There are two ways of interacting with SF2.
 - ### CWI ( Commen Weather Interface )
 >This is an API aimed for being supported by other weather-mods, like; SF1, Atmos and Atmos2. 
