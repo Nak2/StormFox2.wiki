@@ -16,9 +16,15 @@ E.g; `StormFox2.Weather.<X>` has all the weather functions.
 ***Note:** Most functions are inaccessible until `stormfox2.postinit`-hook gets called!*<br>
 ***Tip:** To check if StormFox2 is installed, you can do `if StormFox2 then ..`*
 
-|Variables                                                 |Description|
+|Hooks                                             |Description|
+|--------------------------------------------------|------------------------------------------------------------------------------------------|
+|<nobr>![alt text][sh] stormfox2.preinit</nobr>    |Gets called just before stormfox2.postinit. Use this for new weather-types or heavy edits.|
+|<nobr>![alt text][sh] stormfox2.postinit</nobr>   |Gets called when SF2 is done loading. Use this for interactions.                          |
+
+
+|Main Hooks                                                |Description|
 |----------------------------------------------------------|--------------------|
-|<nobr>![alt text][sh] [Number] StormFox2.Version</nobr>   |Version number      |
+|<nobr>![alt text][sh] StormFox2.Version</nobr>   |Version number      |
 
 |Subcategories                        |Description|
 |-------------------------------------|--------------------------------------------------------------------------------------------|
