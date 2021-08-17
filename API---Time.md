@@ -9,7 +9,7 @@ Time is represented as a [Number] between 0 and 1440.
 | 720      | Midday   ( 12:00 )        |
 | 1080     | Sunset   ( 18:00 )        |
 
-***Note:** Visually; sunrise and sunset might change depending on settings. Consider using StormFox2.Sky.GetStamp instead.*<br>
+***Note:** Visually; sunrise and sunset might change depending on settings. Consider using `StormFox2.Sky.GetStamp()` or `StormFox2.Sun.IsUp()` instead.*<br>
 
 |Hooks                                                           |Description                                                      |
 |----------------------------------------------------------------|-----------------------------------------------------------------|
