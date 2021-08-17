@@ -15,7 +15,8 @@ It is also important to know that not all maps are equal or keep the map-informa
 - Typing `stormfox2_svmenu` in the console will open the server-menu.
 - Typing `stormfox2_menu` will open the client menu.
 - You can also find the controller in the context menu (C - menu), or typing `stormfox2_controller` in the console will also open it.
-***Note:** Server-Menu requires admin access.*
+
+***Note:** Server-Menu and Controller requires admin access and use [CAMI][5] to check for permissions.*
 
 ## Links:
 - **[Workshop][1]**
@@ -28,3 +29,5 @@ It is also important to know that not all maps are equal or keep the map-informa
 [2]:https://discord.com/invite/mefXXt4u9E
 [3]:https://steamcommunity.com/sharedfiles/filedetails/changelog/2447774443
 [4]:https://github.com/Nak2/StormFox2/wiki/API
+
+[5]:https://github.com/glua/CAMI
