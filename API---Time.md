@@ -1,5 +1,3 @@
-## 
-
 ### Time-Number
 Time is represented as a [Number] between 0 and 1440.
 |Number    |Time                       |
