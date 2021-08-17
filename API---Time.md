@@ -28,7 +28,7 @@ Time is represented as a [Number] between 0 and 1440.
 |<nobr>![alt text][sh] [Number] StormFox2.Time.GetSpeed()</nobr>                 |Returns the current time-speed.                           |
 |<nobr>![alt text][sh] [Bool] StormFox2.Time.IsDay ( [Number] = CurrentTime )</nobr>|Returns true if the sun is up.                          |
 |<nobr>![alt text][sh] [Bool] StormFox2.Time.IsNight( [Number] = CurrentTime )</nobr>|Returns true if the sun is down.                      |
-|<nobr>![alt text][sh] [Bool] StormFox2.Time.IsBetween( [Number] From, [Number] To, [Number] = CurrentTime )</nobr>|Returns true if the time is between the two numbers.|
+|<nobr>![alt text][sh] [Bool] StormFox2.Time.IsBetween(</nobr> [Number]&nbsp;From, [Number]&nbsp;To, [Number]&nbsp;=&nbsp;CurrentTime )|Returns true if the time is between the two numbers.|
 |<nobr>![alt text][sh] [Bool] StormFox2.Time.DeltaTime( [Number] From, [Number] To )</nobr>|Returns the amount of time between the two numbers.|
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server Side"
