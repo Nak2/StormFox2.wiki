@@ -6,8 +6,8 @@
 > It is recommended to use CWI in the future for small interactions like checking for rain / snow or time. As it is aimed at being used by other weather-mods.
 
 ***Note:** That this is currently WIP and might change in the future!*<br>
-***Note:** Not all CWI functions might be supported by the weather-mod!*<br>
-***Note:** Most functions are inaccessible until `CWI.Init`-hook gets called!*
+***Note:** Not all CWI functions might be supported by the current weather-mod!*<br>
+***Note:** Most functions are inaccessible until `CWI.Init`-hook gets called!*<br>
 ***Tip:** To check if CWI is available, you can do `if CWI then ..`*
 
 #### CWI functions:
