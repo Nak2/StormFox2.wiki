@@ -35,7 +35,7 @@
 >Unlike SF1, SF2 has been build up in subcategories, making it more organized.
 E.g; `StormFox2.Weather.<X>` has all the weather functions.
 
-> Due to StormFox 2 being more asynchronous, it is required that most additions (i.e new weather-types) are shared created on both the client and server.
+> Due to StormFox 2 being more asynchronous, it is required that most additions (i.e new weather-types) are created on both the client and server.
 
 ***Note:** Most functions are inaccessible until `stormfox2.postinit`-hook gets called!*<br>
 ***Tip:** To check if StormFox2 is installed, you can do `if StormFox2 then ..`*
