@@ -6,6 +6,8 @@
 * ![alt text][sh] [Time](https://github.com/Nak2/StormFox2/wiki/API---Time)
 * ![alt text][sh] [Temperature](https://github.com/Nak2/StormFox2/wiki/API---Temperature)
 * ![alt text][sh] Weather (TBD)
+* ![alt text][sh] Sun (TBD)
+* ![alt text][sh] Moon (TBD)
 * ![alt text][sh] Downfall (TBD)
 * ![alt text][sh] Terrain (TBD)
 * ![alt text][sh] Map (TBD)
