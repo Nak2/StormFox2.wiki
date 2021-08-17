@@ -21,9 +21,10 @@ It is also important to know that not all maps are equal or keep the map-informa
 - **[Workshop][1]**
 - **[Discord][2]**
 - **[Changelog][3]**
-- **API (Soon)** 
+- **[API][4]** 
 
 
-[1]:http://steamcommunity.com/sharedfiles/filedetails/?id=1132466603
+[1]:https://steamcommunity.com/sharedfiles/filedetails/?id=2447774443
 [2]:https://discord.com/invite/mefXXt4u9E
 [3]:https://steamcommunity.com/sharedfiles/filedetails/changelog/2447774443
+[4]:https://github.com/Nak2/StormFox2/wiki/API
