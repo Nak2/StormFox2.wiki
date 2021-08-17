@@ -1,4 +1,6 @@
-**[Home](https://github.com/Nak2/StormFox2/wiki)**<br>
+**Wiki**
+* [Home](https://github.com/Nak2/StormFox2/wiki)
+
 **[API](https://github.com/Nak2/StormFox2/wiki/API)**
 * ![alt text][sh] [Time](https://github.com/Nak2/StormFox2/wiki/API---Time)
 * ![alt text][sh] [Temperature](https://github.com/Nak2/StormFox2/wiki/API---Temperature)
