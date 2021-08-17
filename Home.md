@@ -5,7 +5,7 @@ If you got any problems, you can reach me on Discord [here][2].
 ## Installing / Using SF2
 Performance is heavily relied on what is installed, how big the map is and other variables.
 **SF2 therefor dynamically adjust the quality setting to your FPS!**<br>
-This can be lowered / raised in your clientside setting or `sf_quality_target <fps>`
+This can be lowered / raised in your clientside setting or the convar: `sf_quality_target <fps>`
 Default target is: 45fps.
 
 It is also important to know that not all maps are equal or keep the map-information Hammer deems unnecessary. **Always** check what is supported on the map and tweak the lighting to your liking.
