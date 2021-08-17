@@ -47,7 +47,7 @@ E.g; `StormFox2.Weather.<X>` has all the weather functions.
 |Subcategories                        |Description|
 |-------------------------------------|--------------------------------------------------------------------------------------------|
 |![alt text][sh] [StormFox2.Time]                     |Time related functions.                                                     |
-|![alt text][sh] StormFox2.Temperature                |Temperature functions.                                                      |
+|![alt text][sh] [StormFox2.Temperature]              |Temperature functions.                                                      |
 |![alt text][sh] StormFox2.Weather                    |Weather related functions.                                                  |
 |![alt text][sh] StormFox2.Downfall                   |Downfall is particle functions like raindrops.                              |
 |![alt text][sh] StormFox2.Terrain                    |Terrain are objects that change the map. I.e "snow" that change textures.   |
@@ -58,6 +58,7 @@ E.g; `StormFox2.Weather.<X>` has all the weather functions.
 |![alt text][cl] StormFox2.Environment                |Functions regarding the clients current environment. I.e if they're outside.|
 
 [StormFox2.Time]: https://github.com/Nak2/StormFox2/wiki/API---Time
+[StormFox2.Temperature]: https://github.com/Nak2/StormFox2/wiki/API---Temperature
 
 
 [sv]: https://i.imgur.com/ms7VOvb.png "Server Side"
