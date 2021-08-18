@@ -33,7 +33,7 @@ Time is represented as a [Number] between 0 and 1440.
 |<nobr>![alt text][sh] StormFox2.Time.StringToTime( [String]&nbsp;Time )</nobr>                                                         |[Time-Number]|Takes a string input and tries to convert it to a number. |
 |<nobr>![alt text][sh] StormFox2.Time.TimeToString( [Time-Number]&nbsp;Time&nbsp;=&nbsp;CurrentTime, [Bool]&nbsp;Use12Hour )</nobr>     |[String]     |Returns the time as a string.                             |
 
-[sv]: https://i.imgur.com/ms7VOvb.png "Server Side"
+[sv]: https://i.imgur.com/ms7VOvb.png "Server"
 [sh]: https://i.imgur.com/OEu9WCI.png "Shared"
 [cl]: https://i.imgur.com/Ob2t9EU.png "Client"
 
